@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+    background-color: lightblue;
+}
+
+.mani{
+        height: 200px;
+        width: 300px;
+        background-color: lightpink;
+        position: relative;;
+        left: 155px;
+        color: rgb(20, 36, 207);
+        text-align: center;
+    }
+    .n:hover{
+        background-color:lightcyan;
+        position: relative;;
+        
+    }
